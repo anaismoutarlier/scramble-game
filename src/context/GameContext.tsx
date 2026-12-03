@@ -153,7 +153,7 @@ function GameProviderState({ children, puzzle }: GameProviderStateProps) {
 		[currentAttemptScore, placedTiles, savedProgress],
 	);
 
-	const displayDate = puzzle ? moment(puzzle.date).format("MMMM DD[th], YYYY") : "";
+	const displayDate = puzzle ? moment(puzzle.date).format("MMMM Do, YYYY") : "";
 
 	const value = useMemo<GameContextValue>(
 		() => ({
